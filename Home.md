@@ -21,3 +21,4 @@ Select Build-->Build SystemC from the main menu.  You will need to do this 4 tim
 ![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/core_build_6.png)
 
 ### SystemC Verification Library (SCV)
+**_This section is TBD._**
