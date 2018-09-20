@@ -2,9 +2,7 @@
 This repository contains the [Core SystemC 2.3.2 Language and Examples](http://www.accellera.org/downloads/standards/systemc) and [SystemC Verification Library 2.0.1](http://www.accellera.org/downloads/standards/systemc) compiled with Microsoft Visual Studio Community 2017.  The source code has also been checked in, unmodified, for your convenience.
 
 # Rebuilding the Libraries
-For your convenience, the compiled SystemC.lib libraries have been checked in to the repository.  They can be found here:
-
-If you want to rebuild them then follow the steps below.
+For your convenience, the compiled SystemC.lib libraries have been checked in to the repository.  They can be found [here](https://github.com/torochashu/vs2017_sysc_scv/tree/master/systemc-2.3.2/msvc10/SystemC/x64).  Follow the steps below if you want to rebuild them.
 
 ### Core SystemC Language and Examples
 The procedure below is described in [INSTALL](https://github.com/torochashu/vs2017_sysc_scv/blob/master/systemc-2.3.2/INSTALL).
