@@ -2,15 +2,24 @@
 This repository contains the [Core SystemC 2.3.2 Language and Examples](http://www.accellera.org/downloads/standards/systemc) and [SystemC Verification Library 2.0.1](http://www.accellera.org/downloads/standards/systemc) compiled with Microsoft Visual Studio Community 2017.  The source code has also been checked in, unmodified, for your convenience.
 
 # Rebuilding the Libraries
-The following steps assume that you have started Microsoft Visual Studio Community 2017 and have cloned this repository from GitHub.  To get to this point, follow the steps for cloning a Local Git Repository [here](https://docs.microsoft.com/en-us/visualstudio/python/quickstart-03-python-in-visual-studio-project-from-repository?view=vs-2017) and enter the following in the URL field:
+For your convenience, the compiled SystemC.lib libraries have been checked in to the repository.  They can be found here:
 
-```
-https://github.com/torochashu/vs2017_sysc_scv.git
-```
+If you want to rebuild them then follow the steps below.
 
 ### Core SystemC Language and Examples
 The procedure below is described in [INSTALL](https://github.com/torochashu/vs2017_sysc_scv/blob/master/systemc-2.3.2/INSTALL).
 
-1. 
+Double-click on SystemC.sln found in systemc-2.3.2\msvc10\systemc to build the SystemC.lib libraries.
+![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/core_build_1.png)
+
+A "Retarget Projects" dialog box will open.  Accept all of the default settings and click OK.
+![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/core_build_2.png)
+
+Select Build-->Build SystemC from the main menu.  You will need to do this 4 times: Debug/x64, DebugDLL/x64, Release/x64, and ReleaseDLL/x64.
+![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/core_build_4.png)
+![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/core_build_3.png)
+![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/core_build_7.png)
+![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/core_build_5.png)
+![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/core_build_6.png)
 
 ### SystemC Verification Library (SCV)
