@@ -45,7 +45,7 @@ From the C/C++ tab, select the Language properties and set "Enable Run-Time Type
 
 ![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/create_app_4.png)
 
-From the C/C++ tab, select the Command Line properties and add "/vmg" to the "Additional Options" box.  Click Apply.
+From the C/C++ tab, select the Command Line properties and add "/vmg" to the "Additional Options" box.  Click Apply.  This switch is described [here](https://docs.microsoft.com/en-us/cpp/build/reference/vmb-vmg-representation-method?view=vs-2017).
 
 ![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/create_app_5.png)
 
