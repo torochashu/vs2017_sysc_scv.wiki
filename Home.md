@@ -49,7 +49,7 @@ From the C/C++ tab, select the Command Line properties and add "/vmg" to the "Ad
 
 ![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/create_app_5.png)
 
-From the Linker tab, select the Input properties and type "systemc.lib" in the "Additional Dependencies" box.  Click OK.
+From the Linker tab, select the Input properties and type "SystemC.lib" in the "Additional Dependencies" box.  Click OK.
 
 ![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/create_app_6.png)
 
@@ -57,7 +57,7 @@ From the C/C++ tab, select the General properties and type the path to the Syste
 
 ![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/create_app_7.png)
 
-From the Link tab, select the General properties and type the path to the **_static_** SystemC library in the "Additional Library Directories" box.  You can select either the Debug or Release library.  Click OK.
+From the Linker tab, select the General properties and type the path to the **_static_** SystemC library in the "Additional Library Directories" box.  You can select either the Debug or Release library.  Click OK.
 
 ![](https://github.com/torochashu/vs2017_sysc_scv/blob/master/wiki/images/create_app_8.png)
 
